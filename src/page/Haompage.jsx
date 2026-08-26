@@ -1,0 +1,11 @@
+import React from 'react'
+
+function Haompage() {
+  return (
+    <div>
+      <h1>Hello homepage</h1>
+    </div>
+  )
+}
+
+export default Haompage
